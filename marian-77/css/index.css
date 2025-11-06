@@ -1,0 +1,48 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+ html, body {
+    overflow-x: clip !important;
+  }
+
+.perspective {
+  perspective: 700px;
+}
+
+.flip {
+  position: relative;
+  display: inline-block;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  padding: 0 2px;
+  height: 1.5rem;
+  line-height: 1.5rem;
+}
+
+.flip .front,
+.flip .back {
+  display: inline-block;
+  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  white-space: nowrap;
+}
+
+.flip .front {
+  transform-origin: bottom;
+  transform: rotateX(0deg);
+}
+
+.flip .back {
+  position: absolute;
+  inset: 0;
+  transform-origin: top;
+  transform: rotateX(90deg);
+}
+
+.group:hover .flip .front {
+  transform: rotateX(-90deg);
+}
+.group:hover .flip .back {
+  transform: rotateX(0deg);
+}

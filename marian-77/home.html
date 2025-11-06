@@ -1,0 +1,118 @@
+<!--
+About секция за сайт за палета — Tailwind CSS (CDN)
+Копирай това като част от страницата си. Замени: изображението, името на фирмата и текстовете.
+-->
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>За нас — Секция</title>
+  <!-- Tailwind Play CDN (бързо за прототип) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <section id="about" class="max-w-6xl mx-auto px-6 py-16">
+    <!-- Заглавие -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl sm:text-4xl font-extrabold">За нас</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Надеждни решения за палета — от производство до рециклиране. Качество, устойчивост и персонален подход.</p>
+    </div>
+
+    <!-- Основна колонна: изображение + текст -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+      <!-- Изображение -->
+      <div class="order-2 lg:order-1">
+        <div class="relative rounded-2xl overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1526403224743-2b3c6e2d9c23?q=80&w=1600&auto=format&fit=crop" alt="Екип и производство на палета" class="w-full h-80 object-cover">
+          <div class="absolute left-4 bottom-4 bg-white/90 backdrop-blur-sm p-3 rounded-md text-sm">
+            <strong class="block">Основана 2010 г.</strong>
+            <span class="text-gray-600">Над 10 години опит в бранша</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Текст -->
+      <div class="order-1 lg:order-2">
+        <h3 class="text-2xl font-semibold">Кои сме ние</h3>
+        <p class="mt-4 text-gray-700 leading-relaxed">Ние сме <strong>EcoPal BG</strong> — български производител и търговец на дървени палета. Предлагаме стандартни и персонализирани решения, както и услуги по рециклиране и ремонт. Комбинираме качество, бърза логистика и грижа за околната среда.</p>
+
+        <!-- Мисия и ценности -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 bg-white rounded-lg shadow-sm">
+            <h4 class="font-medium">Нашата мисия</h4>
+            <p class="mt-2 text-sm text-gray-600">Да осигурим надеждни и екологични палета, които улесняват съхранението и транспорта на стоки.</p>
+          </div>
+          <div class="p-4 bg-white rounded-lg shadow-sm">
+            <h4 class="font-medium">Нашите ценности</h4>
+            <p class="mt-2 text-sm text-gray-600">Качество, устойчивост и коректност във всичко, което правим.</p>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a href="/kontakti" class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-green-600 text-white font-medium hover:bg-green-700">Свържете се с нас</a>
+          <a href="/produkti" class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-gray-200 bg-white text-gray-700 hover:bg-gray-50">Разгледайте палета</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Фирмени числа / предимства -->
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+        <div class="text-3xl font-bold">15+</div>
+        <div class="mt-1 text-sm text-gray-500">години опит</div>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+        <div class="text-3xl font-bold">10 000+</div>
+        <div class="mt-1 text-sm text-gray-500">изпълнени поръчки</div>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+        <div class="text-3xl font-bold">100%+</div>
+        <div class="mt-1 text-sm text-gray-500">екологични практики</div>
+      </div>
+    </div>
+
+    <!-- Екип / доверие -->
+    <div class="mt-12 bg-white rounded-2xl p-6 shadow-sm">
+      <div class="flex items-center justify-between">
+        <div>
+          <h4 class="text-lg font-semibold">Нашият екип</h4>
+          <p class="mt-1 text-sm text-gray-600">Опитни майстори, инженери и логистични специалисти.</p>
+        </div>
+        <a href="/za-nas" class="text-sm text-gray-500 hover:underline">Научете повече</a>
+      </div>
+
+      <!-- Малки снимки на екип -->
+      <div class="mt-6 flex -space-x-3">
+        <img class="w-12 h-12 rounded-full border-2 border-white shadow-sm" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop" alt="Екип 1">
+        <img class="w-12 h-12 rounded-full border-2 border-white shadow-sm" src="https://images.unsplash.com/photo-1545996124-1b4a6b7b7b1b?q=80&w=400&auto=format&fit=crop" alt="Екип 2">
+        <img class="w-12 h-12 rounded-full border-2 border-white shadow-sm" src="https://images.unsplash.com/photo-1545996124-1b4a6b7b7b1b?q=80&w=400&auto=format&fit=crop" alt="Екип 3">
+        <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-sm font-medium text-gray-600 border-2 border-white">+8</div>
+      </div>
+    </div>
+
+    <section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-4 text-center grid md:grid-cols-3 gap-12">
+    <div data-aos="fade-up">
+      <h3 class="text-5xl font-bold text-yellow-600">10,000+</h3>
+      <p>Произведени палети годишно</p>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="100">
+      <h3 class="text-5xl font-bold text-yellow-600">500+</h3>
+      <p>Доволни клиенти</p>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="200">
+      <h3 class="text-5xl font-bold text-yellow-600">20</h3>
+      <p>Години опит в индустрията</p>
+    </div>
+  </div>
+</section>
+
+  </section>
+
+</body>
+</html>

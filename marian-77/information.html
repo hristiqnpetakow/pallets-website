@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/transperant-logo2.png" type="image/png" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./js/index.js"></script>
+
+    <title>Мариан77</title>
+  </head>
+  <body>
+    <!-- Header start -->
+    <header
+      class="bg-gradient-to-br from-[#5B3C1E] via-[#A67138] to-[#D6A96E] shadow-xl"
+    >
+      <!-- Main menu -->
+      <div class="main-menu hidden sm:flex justify-around uppercase">
+        <div>
+          <a href="./index.html">
+            <img
+              src="./images/transperant-logo-white.png"
+              alt="logo"
+              class="h-24 w-auto pl-4 py-2"
+            />
+          </a>
+        </div>
+        <nav class="font-medium text-[14px] flex items-center gap-5">
+          <a href="/index.html" class="group perspective tracking-wider">
+            <span class="flip">
+              <span class="front text-white font-semibold">Начало</span>
+              <span class="back text-black font-semibold">Начало</span>
+            </span>
+          </a>
+
+          <a href="/about.html" class="group perspective tracking-wider">
+            <span class="flip">
+              <span class="front text-white font-semibold">Информация</span>
+              <span class="back text-black font-semibold">Информация</span>
+            </span>
+          </a>
+
+          <a href="/contact.html" class="group perspective tracking-wider">
+            <span class="flip">
+              <span class="front text-white font-semibold">Контакти</span>
+              <span class="back text-black font-semibold">Контакти</span>
+            </span>
+          </a>
+        </nav>
+
+        <button>
+          <a
+            class="border rounded-sm py-2 px-7 text-white font-bold bg-[#A67138] hover:bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E] tracking-wider"
+            href="./contact.html"
+            >Направи запитване</a
+          >
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div class="mobile-menu sm:hidden flex justify-between items-center">
+        <div>
+          <a href="./index.html">
+            <img
+              src="./images/transperant-logo.png"
+              alt="logo"
+              class="h-24 w-auto pl-4 py-2"
+            />
+          </a>
+        </div>
+        <button
+          id="menu-toggle"
+          class="px-2 py-1 mr-2 menu-btn text-xl border-1 rounded-sm text-center"
+          aria-label="Отвори меню"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="hidden flex flex-col text-center">
+        <ul
+          class="bg-red-100 p-2 font-semibold uppercase bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E] shadow-xl"
+        >
+          <li class="border-b mb-2"><a href="index.html">Начало</a></li>
+          <li class="border-b mb-2">
+            <a href="information.html">Информация</a>
+          </li>
+          <li class="border-b mb-2"><a href="gallery.html">Галерия</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Header end -->
+
+    <!-- Hero section -->
+ <section id="galeria" class="relative h-screen w-full overflow-hidden py-24 bg-gray-50">
+      <div class="absolute inset-0 z-0 py-4">
+
+        <div class="swiper swiperTop mb-6">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img
+                src="images/paleta2.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="images/paleta2.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="images/paleta2.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="images/paleta2.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="images/paleta2.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper swiperBottom">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img
+                src="/images/paleta3.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/images/paleta3.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/images/paleta3.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/images/paleta3.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/images/paleta3.jpg"
+                class="h-64 max-w-[400px] object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-4">
+        <h1 class="text-5xl font-extrabold mb-4 tracking-tight">
+          Иглолистни палети и скари
+        </h1>
+        <p class="text-lg max-w-2xl mx-auto">
+          Научете повече за качествените иглолистни палети и скари, които
+          произвеждаме с грижа за устойчивост и здравина.
+        </p>
+        <div class="mt-8 flex justify-center flex-wrap gap-3">
+          <a
+            href="#types"
+            class="px-6 py-3 text-white uppercase rounded-full font-semibold bg-[#A67138] hover:bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E]"
+            >Видове</a
+          >
+          <a
+            href="#video"
+            class="px-6 py-3 text-white uppercase rounded-full font-semibold bg-[#A67138] hover:bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E]"
+            >Видео</a
+          >
+          <a
+            href="#gallery"
+            class="px-6 py-3 text-white uppercase rounded-full font-semibold bg-[#A67138] hover:bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E]"
+            >Галерия</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- Hero section end -->
+
+    <!-- Types section -->
+    <section id="types" class="max-w-7xl mx-auto px-6 pt-18 pb-24">
+      <h2 class="text-4xl font-bold text-center mb-12">Нашите продукти</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div
+          class="group bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 transition-transform duration-300"
+        >
+          <img
+            src="/images/paleta2.jpg"
+            class="h-56 w-full object-cover group-hover:scale-105 transition-transform duration-300"
+            alt="Иглолистни палети"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Иглолистни палети</h3>
+            <p class="text-gray-600 text-sm">
+              Висококачествени палети от иглолистна дървесина, подходящи за
+              транспорт и складиране. Надеждни, здрави и устойчиви.
+            </p>
+          </div>
+        </div>
+        <div
+          class="group bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 transition-transform duration-300"
+        >
+          <img
+            src="/images/paleta3.jpg"
+            class="h-56 w-full object-cover group-hover:scale-105 transition-transform duration-300"
+            alt="Иглолистни скари"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Иглолистни скари</h3>
+            <p class="text-gray-600 text-sm">
+              Дървени скари от иглолистна дървесина за транспорт, складиране и
+              индустриални нужди. Здрави и екологични.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Types section end -->
+
+    <!-- Video section -->
+    <section
+      id="video"
+      class="relative bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E] text-white py-24 px-6 -skew-y-3"
+    >
+      <div class="max-w-5xl mx-auto text-center skew-y-3">
+        <h2 class="text-4xl font-bold mb-6">
+          Как произвеждаме нашите иглолистни палети и скари
+        </h2>
+        <p class="max-w-2xl mx-auto text-white/90 mb-8">
+          Вижте процеса – от обработката на иглолистната дървесина до готовите
+          палети и скари, преминали през строг контрол на качеството.
+        </p>
+        <div
+          class="aspect-w-16 aspect-h-9 rounded-2xl overflow-hidden shadow-2xl"
+        >
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/fR5R4OBzR9o"
+            title="Видео за производство на иглолистни палети и скари"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <!-- Video section end -->
+
+    <!-- Gallery section -->
+    <section id="gallery" class="max-w-7xl mx-auto py-24 px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Галерия</h2>
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        <img
+          src="images/paleta1.jpg"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Склад с палети"
+        />
+        <img
+          src="images/paleta2.jpg"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Производство"
+        />
+        <img
+          src="images/paleta2.png"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Рециклиране"
+        />
+        <img
+          src="images/paleta3.jpg"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Готови палети"
+        />
+        <img
+          src="images/paleta2.jpg"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Готови скари"
+        />
+        <img
+          src="images/paleta3.jpg"
+          class="rounded-2xl w-full hover:scale-[1.02] transition-transform duration-300"
+          alt="Транспорт"
+        />
+      </div>
+    </section>
+    <!-- Gallery section end -->
+
+    
+
+    <!-- Contact section -->
+    <section
+      class="relative py-24 bg-[#F2D9A7] text-[#A67138] text-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1603126857599-bb9d8d4b6b2a?q=80&w=1600')] bg-cover bg-center opacity-20"
+      ></div>
+      <div class="relative z-10">
+        <h2 class="text-4xl font-bold mb-4">
+          Готови ли сте да започнем съвместна работа?
+        </h2>
+        <p class="max-w-xl mx-auto mb-8 text-[#A67138]">
+          Свържете се с нас за индивидуални решения и качествени иглолистни
+          палети и скари за вашия бизнес.
+        </p>
+        <a
+          href="/contact.html"
+          class="inline-block px-8 py-3 bg-[#A67138] text-white rounded-full font-semibold hover:bg-gradient-to-br from-[#5B3C1E] via-[#A67138] to-[#D6A96E] transition"
+          >Свържете се с нас</a
+        >
+      </div>
+    </section>
+    <!-- Contact section end -->
+
+    <!-- Footer -->
+    <footer
+      class="bg-gradient-to-br from-[#D6A96E] via-[#A67138] to-[#5B3C1E] shadow-xl py-5"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10"
+      >
+        <!-- Logo -->
+        <div>
+          <a href="/index.html">
+            <img
+              src="/images/transperant-logo2.png"
+              alt="PaletiBG"
+              class="w-32 mb-4"
+            />
+          </a>
+          <p class="text-white text-sm">
+            Качествени палети за всеки бизнес – нови и рециклирани, с грижа за
+            околната среда.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4 text-white">Информация</h3>
+          <ul class="space-y-2 text-sm text-white">
+            <li>
+              <a href="/index.html" class="hover:underline transition"
+                >Начало</a
+              >
+            </li>
+            <li>
+              <a href="/about.html" class="hover:underline transition"
+                >За нас</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:underline transition">Продукти</a>
+            </li>
+            <li>
+              <a href="/privacy.html" class="hover:underline transition"
+                >Политика за поверителност</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- Contacts -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4 text-white">Контакти</h3>
+          <ul class="text-sm text-white space-y-2">
+            <li>
+              <div class="flex flex-row">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-phone"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path
+                    d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"
+                  />
+                </svg>
+                <a class="ml-1 hover:underline" href="tel:0889944945"
+                  >+359 889 944 945</a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="flex flex-row">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path
+                    d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"
+                  />
+                  <path d="M3 7l9 6l9 -6" />
+                </svg>
+                <a
+                  class="ml-2 hover:underline"
+                  href="mailto:atanaspopchev77@gmail.com"
+                  >atanaspopchev77@gmail.com</a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="flex flex-row">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                  <path
+                    d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"
+                  />
+                </svg>
+                <a
+                  class="ml-2 hover:underline"
+                  href="https://www.google.com/maps/place/%D1%83%D0%BB.+%E2%80%9E%D0%98%D0%B2%D0%B0%D0%BD+%D0%9A%D0%BB%D0%B8%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%E2%80%9C+1,+4640+%D0%A0%D0%B0%D0%BA%D0%B8%D1%82%D0%BE%D0%B2%D0%BE/@41.9957909,24.0859068,17z/data=!4m13!1m7!3m6!1s0x14ab63b1174102f9:0x93aa424bce65ecc8!2z0YPQuy4g4oCe0JjQstCw0L0g0JrQu9C40L3Rh9Cw0YDQvtCy4oCcIDEsIDQ2NDAg0KDQsNC60LjRgtC-0LLQvg!3b1!8m2!3d41.9957869!4d24.0884576!3m4!1s0x14ab63b1174102f9:0x93aa424bce65ecc8!8m2!3d41.9957869!4d24.0884576?entry=ttu&g_ep=EgoyMDI1MTAwMS4wIKXMDSoASAFQAw%3D%3D"
+                  >гр. Ракитово ул. „Иван Клинчаров“ 1</a
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="mt-10 border-t border-white pt-5 text-center text-sm text-white"
+      >
+        © 2025 МАРИАН77. Всички права запазени.
+      </div>
+    </footer>
+    <!-- Footer end -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+      window.onload = function () {
+        const swiperTop = new Swiper(".swiperTop", {
+          slidesPerView: 3,
+          spaceBetween: 1,
+          loop: true,
+          freeMode: true,
+          speed: 11000,
+          autoplay: {
+            delay: 0,
+            disableOnInteraction: false, // не спира при клик
+            pauseOnMouseEnter: false, // не спира при hover
+          },
+          allowTouchMove: false,
+          simulateTouch: false,
+        });
+
+        const swiperBottom = new Swiper(".swiperBottom", {
+          slidesPerView: 3,
+          spaceBetween: 1,
+          loop: true,
+          freeMode: true,
+          speed: 13000,
+          autoplay: {
+            delay: 0,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: false,
+            reverseDirection: true,
+          },
+        });
+
+        setInterval(() => {
+          swiperTop.autoplay.stop();
+          swiperBottom.autoplay.stop();
+
+          swiperTop.params.autoplay.reverseDirection =
+            !swiperTop.params.autoplay.reverseDirection;
+          swiperBottom.params.autoplay.reverseDirection =
+            !swiperBottom.params.autoplay.reverseDirection;
+
+          swiperTop.autoplay.start();
+          swiperBottom.autoplay.start();
+        }, 7000);
+      };
+    </script>
+  </body>
+</html>
